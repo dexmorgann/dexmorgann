@@ -26,6 +26,8 @@ Busco trabalho remoto em IA e automação, para empresas do Brasil ou de fora.
 
 ## 🎬 Fábrica de vídeos narrados com IA
 
+📂 **Código:** [dexmorgann/fabrica-de-videos-ia](https://github.com/dexmorgann/fabrica-de-videos-ia)
+
 Um kit que transforma um roteiro em vídeo pronto (mp4), sem editor de vídeo. O agente lê um manual (skill),
 gera a narração com o tempo de cada palavra, monta as cenas em HTML animado e renderiza. Cada peça entra
 na tela na palavra exata em que é falada.
