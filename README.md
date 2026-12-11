@@ -2,7 +2,7 @@
 
 **Automação com IA · produção de vídeo por código · times de agentes de IA aplicados a conteúdo e negócios**
 
-Não venho da programação. Eu construo sistemas que funcionam dirigindo agentes de IA (Claude Code, Codex, Gemini):
+Eu construo sistemas que funcionam dirigindo agentes de IA (Claude Code, Codex, Gemini):
 desenho o processo, escrevo as regras, testo, corrijo e coloco pra rodar. Hoje isso virou uma fábrica de vídeos
 e automações que produzem e publicam conteúdo todos os dias em 4 páginas, quase sem trabalho manual.
 
