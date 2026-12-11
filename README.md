@@ -4,7 +4,7 @@
 
 Não venho da programação. Eu construo sistemas que funcionam dirigindo agentes de IA (Claude Code, Codex, Gemini):
 desenho o processo, escrevo as regras, testo, corrijo e coloco pra rodar. Hoje isso virou uma fábrica de vídeos
-e um time de bots que produz e publica conteúdo todos os dias, quase sem trabalho manual.
+e automações que produzem e publicam conteúdo todos os dias em 4 páginas, quase sem trabalho manual.
 
 Sou dono de duas empresas de limpeza nos EUA, com sites feitos por mim, e estou cursando
 **Tecnologia em Inteligência Artificial e Automação Digital na UniFECAF**.
@@ -79,6 +79,17 @@ Eu entrego pacotes de trabalho prontos para o time executar sozinho:
 - o vídeo do dia com capa, legenda, primeiro comentário e a lista de fontes;
 - o perfil do canal (nome, bio, link).
 
+## 📱 Outras páginas 100% automatizadas
+
+Além do Politicagem Real, tenho mais três páginas no Instagram, cada uma num nicho diferente, todas produzidas
+e publicadas por automação com IA: tema, roteiro, vídeo, legenda e postagem.
+
+| Página | Nicho | Como funciona |
+|---|---|---|
+| [**Manual de Mãe**](https://www.instagram.com/manualldemae/) | Maternidade prática para mães de primeira viagem | Reels com checklists e dicas sem culpa; checklist grátis no link da bio ([manualdemae.app](https://manualdemae.app)) |
+| [**Palavra Viva TV**](https://www.instagram.com/palavraviva.tv/) | Histórias da Bíblia que quase ninguém conta | Reels contando passagens menos conhecidas da Bíblia |
+| [**Código Astral**](https://www.instagram.com/codigoastrall/) | Astrologia e signos, "sem enrolação" | Agenda fixa: posts todo dia às 12h e às 18h e o céu da semana aos domingos; guia 2027 de cada signo no link da bio |
+
 ## 🌐 Sites das minhas empresas
 
 | Empresa | O que é | O que eu fiz |
@@ -104,7 +115,8 @@ I build working systems by directing AI agents (Claude Code, Codex, Gemini). My 
 with 10 narrated formats (iceberg documentaries, news dossiers, animated maps, rankings, timelines, quizzes and more)
 that turns a script into a finished mp4, with word-level voice timing and editing rules enforced in code.
 It powers **Politicagem Real**, a fully automated, fact-checked Brazilian politics channel run by a team of AI agents
-on OpenBot, which publishes one video a day. I also own two cleaning companies in the Seattle area and built
+on OpenBot, which publishes one video a day, plus three more fully automated Instagram pages (parenting, Bible
+stories and astrology). I also own two cleaning companies in the Seattle area and built
 their websites. Currently studying AI & Digital Automation at UniFECAF and open to remote work in AI and automation.
 
 📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/thiago-nascimento-88608a443/)
