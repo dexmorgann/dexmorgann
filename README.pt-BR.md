@@ -63,6 +63,10 @@ Para ele criei o motor de layout "fita" (polaroides tortas, textos riscados em v
 para vídeo 4:3), a partir de um estudo de 5 canais de referência, e uma cadeia de voz própria no REAPER.
 O ritmo muda sozinho por camada: leve e rápido no topo, lento e documental no fundo.
 
+![Abertura da camada 1 do piloto do iceberg](docs/iceberg-camada-1.gif)
+
+*Abertura da camada 1 no piloto (o GIF não tem som): a tela desliga como TV de tubo, entra o cartão da camada com o nome da trilha original do canal, o título do tópico se digita sobre a estática de fita VHS e começa a mídia real da época. As telas e filmagens de arquivo pertencem aos seus donos.*
+
 ## 🏛️ Politicagem Real: canal de política 100% automatizado
 
 [@politicagemreal](https://www.instagram.com/politicagemreal/) no Instagram, YouTube e TikTok.

@@ -65,6 +65,10 @@ For it I built the "tape" layout engine (tilted polaroids, red strike-throughs, 
 for 4:3 footage), based on a study of 5 reference channels, plus my own voice chain in REAPER.
 The pacing changes automatically by layer: light and fast at the top, slow and documentary-like at the bottom.
 
+![Opening of layer 1 of the iceberg pilot](docs/iceberg-camada-1.gif)
+
+*Opening of layer 1 in the pilot (the GIF has no sound): the screen switches off like a CRT TV, the layer card comes in with the name of the channel's original track, the topic title types itself over VHS static, and then the real footage from the era starts. Archival screens and footage belong to their respective owners.*
+
 ## 🏛️ Politicagem Real: a fully automated politics channel
 
 [@politicagemreal](https://www.instagram.com/politicagemreal/) on Instagram, YouTube and TikTok.
